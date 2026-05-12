@@ -1,0 +1,10 @@
+/*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+================  (Banner superior)  ====================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+.carosel img{
+    /*Altura ixa para deixar o banner uniforme*/
+    height: 250px;
+    /* Garante que a imagem preencha o espaço sem dis*/
+    object-fit: cover;
+}
